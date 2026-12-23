@@ -1,60 +1,50 @@
-# Waybook for Karoo — releases
+# Waybook for Karoo
 
-Public download and auto-update channel for **Waybook**, an extension for the
-[Hammerhead Karoo](https://www.hammerhead.io/) that turns any loaded route into an
-illustrated, offline guide to the places along your ride.
+**Find great places on your route and nearby.**
 
-Load a route, tap Build, and the cafés, climbs, villages and sights along it come with you,
-along with the reason riders know them. Photos, opening hours, and how far ahead each one
-stands. Once it is built it needs no signal.
+How far to the next café? Is it open? How far off the route is it? Waybook puts the answers on your Hammerhead Karoo. It’s free, and you can start riding without an account.
 
-- **Website:** https://waybook.cc/karoo
-- **This repo holds only the packaged Karoo app (APK) releases** — not the source; see
-  [LICENSE](./LICENSE).
+[Plan a ride](https://waybook.cc/) · [See how it works](https://waybook.cc/karoo) · [What's new](https://waybook.cc/karoo/releases) · [Download the latest APK](https://github.com/jakubfoglar/waybook-karoo/releases/latest)
 
-|  |  |  |  |
-|:--:|:--:|:--:|:--:|
-| <img src="docs/route.png" width="200" alt="The ROUTE tab: every place along the ride, in order"> | <img src="docs/place.jpg" width="200" alt="A place card: photo, story and Navigate here"> | <img src="docs/nearby.png" width="200" alt="The NEARBY tab: what is around you right now"> | <img src="docs/field.png" width="200" alt="The Waybook data field on a ride screen"> |
-| **The route, in order**, with photos, opening hours and the distance ahead. | **Tap one for the card**: what it is, why riders know it, and where the words came from. | **Nearby**, for when the plan changes — filtered to coffee, food or something to look at. | **On the ride screen**, so you never open the app. |
+<p>
+  <img src="https://waybook.cc/karoo/store/v2/route.png" width="31%" alt="Stops in riding order on Karoo">
+  <img src="https://waybook.cc/karoo/store/v2/place.png" width="31%" alt="A place card with a photo and practical details">
+  <img src="https://waybook.cc/karoo/store/v2/nearby.png" width="31%" alt="Nearby places on Karoo">
+</p>
 
-Every place is also a pin on the map you already navigate with, and *Navigate here* hands it
-to turn-by-turn with the detour it will cost you.
+## Get started
 
-|  |  |
-|:--:|:--:|
-| <img src="docs/map.png" width="240" alt="Waybook pins on the Karoo's map beside the navigation line"> | <img src="docs/map-nearby.png" width="240" alt="Nearby's search circle drawn around the rider with pins inside it"> |
-| **On the route**, next to the line you are following. | **Nearby**, drawn around you as you ride. |
+1. Connect your Karoo to Wi-Fi and open **Extensions** from the main menu.
+2. Find **Waybook** in the Extension Library and tap **Install**.
+3. Load a route, open Waybook and tap **Build**. Riding without a route? Open **Nearby**.
 
-## Install
+Drag along the route bar to look ahead. Switch between **Profile** and **Timeline** in Settings. If your route has no elevation data, you’ll see a straight line. Filter the list to find water, a bakery or a bike shop. Tap a place to see photos, opening hours and a description where available, or choose **Navigate here** to ride there.
 
-Waybook is sideloaded (it is not in Hammerhead's app store).
+## Plan on the web, ride with Karoo
 
-1. On the Karoo, allow installing apps from unknown sources (the installer prompts you the
-   first time).
-2. Download the latest `waybook-<n>.apk` from the
-   **[Releases page](https://github.com/jakubfoglar/waybook-karoo/releases/latest)** — the
-   easiest path is to open that page in the Karoo's browser and download directly to the
-   device; you can also transfer the APK over USB.
-3. Tap the APK to install.
-4. Open **Waybook** from the app list, then add the **Waybook** data field to a ride screen
-   (long-press a field → pick Waybook).
+Draw a route or import a GPX at [waybook.cc](https://waybook.cc/). Want to remember which café has the sunny terrace? Star it and add a private note.
 
-That is the only sideload. After the first install, updates are one tap: open Waybook →
-**Check for update** (needs WiFi). The app installs the newest release from this repo
-itself — no cable, no laptop.
+- **Routes** — Connect your SRAM (Hammerhead) account in the web planner. Saved routes sync to Karoo automatically.
+- **Stars and notes** — In Waybook Settings on Karoo, tap **Link account** and scan the code to pair your Waybook account.
 
-## Beta
+<p>
+  <img src="https://waybook.cc/karoo/store/v2/planner.png" width="31%" alt="Planning a route on the web and syncing with Karoo">
+  <img src="https://waybook.cc/karoo/store/v2/field.png" width="31%" alt="Waybook data field on a Karoo ride screen">
+  <img src="https://waybook.cc/karoo/store/v2/offline.png" width="31%" alt="Route information available during a ride without signal">
+</p>
 
-Waybook is in beta. During the beta the app sends anonymous diagnostics, position included,
-so that real rides find the bugs. A switch in Settings turns that off, and
-[waybook.cc/privacy](https://waybook.cc/privacy) says what gets sent.
+Add a **Waybook** data field to a ride screen to see upcoming stops while you ride. Build your list on Wi-Fi or through the Hammerhead Companion app on your phone. If you lose signal, you can still browse the stops and details already loaded on your Karoo.
 
-## Licensing & attribution
+## Updates and manual installation
 
-Waybook is © 2026 Jakub Foglar, all rights reserved, and is **not** open source; the terms
-of use are in the [Waybook License](./LICENSE). Place data is assembled from OpenStreetMap,
-Wikipedia / Wikivoyage / Wikidata and Wikimedia Commons under their own licenses; full
-attribution is in [NOTICE.md](./NOTICE.md).
+To update, connect to Wi-Fi and open **Waybook → Settings → Check for update**.
 
-An independent extension — **not affiliated with Hammerhead or SRAM**. "Karoo" is a
-trademark of its owner.
+For a manual install, download the APK attached to the [latest public release](https://github.com/jakubfoglar/waybook-karoo/releases/latest). If you use Android platform tools, run `adb install -r path/to/waybook.apk` with the downloaded file to update in place.
+
+## Privacy and credits
+
+Sharing diagnostics is optional. You can change that choice in Waybook Settings. The [privacy policy](https://waybook.cc/privacy) explains what the app sends and how long reports are kept.
+
+This repository distributes the signed Karoo app. The source code is private. See the [Waybook License](./LICENSE), [third-party notices](./NOTICE.md) and [map and place credits](https://waybook.cc/data).
+
+Waybook is © 2026 Jakub Foglar. All rights reserved. Waybook is an independent extension and is not affiliated with Hammerhead or SRAM. Karoo is a trademark of its owner.
