@@ -16,7 +16,7 @@ How far to the next café? Is it open? How far off the route is it? Waybook puts
 
 1. Connect your Karoo to Wi-Fi and open **Extensions** from the main menu.
 2. Find **Waybook** in the Extension Library and tap **Install**.
-3. Load a route, open Waybook and tap **Build**. Riding without a route? Open **Nearby**.
+3. Load a route on Karoo. Waybook finds places along it automatically. Riding without a route? Open **Nearby**.
 
 Drag along the route bar to look ahead. Switch between **Profile** and **Timeline** in Settings. If your route has no elevation data, you’ll see a straight line. Filter the list to find water, a bakery or a bike shop. Tap a place to see photos, opening hours and a description where available, or choose **Navigate here** to ride there.
 
@@ -33,7 +33,7 @@ Draw a route or import a GPX at [waybook.cc](https://waybook.cc/). Want to remem
   <img src="https://waybook.cc/karoo/store/v2/offline.png" width="31%" alt="Route information available during a ride without signal">
 </p>
 
-Add a **Waybook** data field to a ride screen to see upcoming stops while you ride. Build your list on Wi-Fi or through the Hammerhead Companion app on your phone. If you lose signal, you can still browse the stops and details already loaded on your Karoo.
+Add a **Waybook** data field to a ride screen to see upcoming stops while you ride. Waybook can find stops over Wi-Fi or through the Hammerhead Companion app on your phone. If you lose signal, you can still browse the stops and details already loaded on your Karoo.
 
 ## Updates and manual installation
 
